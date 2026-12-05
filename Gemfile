@@ -9,6 +9,6 @@ gem "rake", "~> 13.4"
 
 gem "thor", "~> 1.5"
 
-gem "rubocop", "~> 1.92"
+gem "rubocop", "~> 1.93"
 
 gem "minitest", "~> 6.1", group: :test
